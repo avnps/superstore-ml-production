@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Data & DB
+*.db
+data/
+
+# Models
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
